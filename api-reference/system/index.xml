@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>시스템 관리 on LENA Docs</title><link>https://gongpyung.github.io/api-reference/system/</link><description>Recent content in 시스템 관리 on LENA Docs</description><generator>Hugo</generator><language>ko</language><atom:link href="https://gongpyung.github.io/api-reference/system/index.xml" rel="self" type="application/rss+xml"/><item><title>모든 시스템 조회</title><link>https://gongpyung.github.io/api-reference/system/list-systems/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/system/list-systems/</guid><description>&lt;h2 id="get-restsystems"&gt;GET /rest/systems&lt;/h2&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>시스템 관리 on LENA Docs</title><link>https://kimjno.github.io/api-reference/system/</link><description>Recent content in 시스템 관리 on LENA Docs</description><generator>Hugo</generator><language>ko</language><atom:link href="https://kimjno.github.io/api-reference/system/index.xml" rel="self" type="application/rss+xml"/><item><title>모든 시스템 조회</title><link>https://kimjno.github.io/api-reference/system/list-systems/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/system/list-systems/</guid><description>&lt;h2 id="get-restsystems"&gt;GET /rest/systems&lt;/h2&gt;
 &lt;p&gt;사용자가 접근 가능한 모든 시스템 목록을 조회합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -83,7 +83,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/systems?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>시스템 상세 조회</title><link>https://gongpyung.github.io/api-reference/system/get-system/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/system/get-system/</guid><description>&lt;h2 id="get-restsystemssystemname"&gt;GET /rest/systems/{systemName}&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>시스템 상세 조회</title><link>https://kimjno.github.io/api-reference/system/get-system/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/system/get-system/</guid><description>&lt;h2 id="get-restsystemssystemname"&gt;GET /rest/systems/{systemName}&lt;/h2&gt;
 &lt;p&gt;특정 시스템의 상세 정보를 조회합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -158,7 +158,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/systems/{systemName}?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>시스템 생성</title><link>https://gongpyung.github.io/api-reference/system/create-system/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/system/create-system/</guid><description>&lt;h2 id="post-restsystems"&gt;POST /rest/systems&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>시스템 생성</title><link>https://kimjno.github.io/api-reference/system/create-system/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/system/create-system/</guid><description>&lt;h2 id="post-restsystems"&gt;POST /rest/systems&lt;/h2&gt;
 &lt;p&gt;새로운 시스템을 생성합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -211,7 +211,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -X POST &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/systems?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>시스템 수정</title><link>https://gongpyung.github.io/api-reference/system/modify-system/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/system/modify-system/</guid><description>&lt;h2 id="put-restsystemssystemname"&gt;PUT /rest/systems/{systemName}&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>시스템 수정</title><link>https://kimjno.github.io/api-reference/system/modify-system/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/system/modify-system/</guid><description>&lt;h2 id="put-restsystemssystemname"&gt;PUT /rest/systems/{systemName}&lt;/h2&gt;
 &lt;p&gt;시스템 정보를 수정합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -270,7 +270,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -X PUT &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/systems/{systemName}?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>시스템 삭제</title><link>https://gongpyung.github.io/api-reference/system/delete-system/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/system/delete-system/</guid><description>&lt;h2 id="delete-restsystemssystemname"&gt;DELETE /rest/systems/{systemName}&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>시스템 삭제</title><link>https://kimjno.github.io/api-reference/system/delete-system/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/system/delete-system/</guid><description>&lt;h2 id="delete-restsystemssystemname"&gt;DELETE /rest/systems/{systemName}&lt;/h2&gt;
 &lt;p&gt;시스템을 삭제합니다. 하위 노드가 없어야 삭제 가능합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>메트릭 조회 on LENA Docs</title><link>https://gongpyung.github.io/api-reference/metrics/</link><description>Recent content in 메트릭 조회 on LENA Docs</description><generator>Hugo</generator><language>ko</language><atom:link href="https://gongpyung.github.io/api-reference/metrics/index.xml" rel="self" type="application/rss+xml"/><item><title>모든 노드 메트릭 조회</title><link>https://gongpyung.github.io/api-reference/metrics/list-all-node-metrics/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/metrics/list-all-node-metrics/</guid><description>&lt;h2 id="get-metersnodes"&gt;GET /meters/nodes&lt;/h2&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>메트릭 조회 on LENA Docs</title><link>https://kimjno.github.io/api-reference/metrics/</link><description>Recent content in 메트릭 조회 on LENA Docs</description><generator>Hugo</generator><language>ko</language><atom:link href="https://kimjno.github.io/api-reference/metrics/index.xml" rel="self" type="application/rss+xml"/><item><title>모든 노드 메트릭 조회</title><link>https://kimjno.github.io/api-reference/metrics/list-all-node-metrics/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/metrics/list-all-node-metrics/</guid><description>&lt;h2 id="get-metersnodes"&gt;GET /meters/nodes&lt;/h2&gt;
 &lt;p&gt;모든 노드의 메트릭 정보를 일괄 조회합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -40,7 +40,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/meters/nodes?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>특정 노드 메트릭 조회</title><link>https://gongpyung.github.io/api-reference/metrics/get-node-metrics/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/metrics/get-node-metrics/</guid><description>&lt;h2 id="get-metersnodesnodenamesystemssystemname"&gt;GET /meters/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>특정 노드 메트릭 조회</title><link>https://kimjno.github.io/api-reference/metrics/get-node-metrics/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/metrics/get-node-metrics/</guid><description>&lt;h2 id="get-metersnodesnodenamesystemssystemname"&gt;GET /meters/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
 &lt;p&gt;특정 노드의 상세 메트릭 정보를 조회합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -92,7 +92,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/meters/nodes/{nodeName}/systems/{systemName}?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>노드 전체 메트릭 조회 (서버 포함)</title><link>https://gongpyung.github.io/api-reference/metrics/get-node-all-metrics/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/metrics/get-node-all-metrics/</guid><description>&lt;h2 id="get-metersnodesnodenamesystemssystemnameall"&gt;GET /meters/nodes/{nodeName}/systems/{systemName}/all&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>노드 전체 메트릭 조회 (서버 포함)</title><link>https://kimjno.github.io/api-reference/metrics/get-node-all-metrics/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/metrics/get-node-all-metrics/</guid><description>&lt;h2 id="get-metersnodesnodenamesystemssystemnameall"&gt;GET /meters/nodes/{nodeName}/systems/{systemName}/all&lt;/h2&gt;
 &lt;p&gt;노드와 소속 서버의 전체 메트릭을 일괄 조회합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -144,7 +144,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/meters/nodes/{nodeName}/systems/{systemName}/all?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>WAS 서버 메트릭 조회</title><link>https://gongpyung.github.io/api-reference/metrics/get-was-server-metrics/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/metrics/get-was-server-metrics/</guid><description>&lt;h2 id="get-meterswasserversserveridnodesnodenamesystemssystemname"&gt;GET /meters/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>WAS 서버 메트릭 조회</title><link>https://kimjno.github.io/api-reference/metrics/get-was-server-metrics/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/metrics/get-was-server-metrics/</guid><description>&lt;h2 id="get-meterswasserversserveridnodesnodenamesystemssystemname"&gt;GET /meters/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
 &lt;p&gt;특정 WAS 서버의 메트릭(JVM Heap, Thread, GC 등)을 조회합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -202,7 +202,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/meters/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>웹 서버 메트릭 조회</title><link>https://gongpyung.github.io/api-reference/metrics/get-web-server-metrics/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/metrics/get-web-server-metrics/</guid><description>&lt;h2 id="get-meterswebserversserveridnodesnodenamesystemssystemname"&gt;GET /meters/web/servers/{serverId}/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>웹 서버 메트릭 조회</title><link>https://kimjno.github.io/api-reference/metrics/get-web-server-metrics/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/metrics/get-web-server-metrics/</guid><description>&lt;h2 id="get-meterswebserversserveridnodesnodenamesystemssystemname"&gt;GET /meters/web/servers/{serverId}/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
 &lt;p&gt;특정 웹 서버의 메트릭(연결 수, 요청 수 등)을 조회합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -258,7 +258,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/meters/web/servers/{serverId}/nodes/{nodeName}/systems/{systemName}?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>세션 서버 메트릭 조회</title><link>https://gongpyung.github.io/api-reference/metrics/get-session-server-metrics/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/metrics/get-session-server-metrics/</guid><description>&lt;h2 id="get-meterssessionserversserveridnodesnodenamesystemssystemname"&gt;GET /meters/session/servers/{serverId}/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>세션 서버 메트릭 조회</title><link>https://kimjno.github.io/api-reference/metrics/get-session-server-metrics/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/metrics/get-session-server-metrics/</guid><description>&lt;h2 id="get-meterssessionserversserveridnodesnodenamesystemssystemname"&gt;GET /meters/session/servers/{serverId}/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
 &lt;p&gt;특정 세션 서버의 메트릭을 조회합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -313,7 +313,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/meters/session/servers/{serverId}/nodes/{nodeName}/systems/{systemName}?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>WAS 컨테이너 메트릭 조회</title><link>https://gongpyung.github.io/api-reference/metrics/get-was-container-metrics/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/metrics/get-was-container-metrics/</guid><description>&lt;h2 id="get-meterswascontainerhostname"&gt;GET /meters/was/container/{hostName}&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>WAS 컨테이너 메트릭 조회</title><link>https://kimjno.github.io/api-reference/metrics/get-was-container-metrics/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/metrics/get-was-container-metrics/</guid><description>&lt;h2 id="get-meterswascontainerhostname"&gt;GET /meters/was/container/{hostName}&lt;/h2&gt;
 &lt;p&gt;WAS 컨테이너의 메트릭을 호스트명 기준으로 조회합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -357,7 +357,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/meters/was/container/{hostName}?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>웹 컨테이너 메트릭 조회</title><link>https://gongpyung.github.io/api-reference/metrics/get-web-container-metrics/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/metrics/get-web-container-metrics/</guid><description>&lt;h2 id="get-meterswebcontainerhostname"&gt;GET /meters/web/container/{hostName}&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>웹 컨테이너 메트릭 조회</title><link>https://kimjno.github.io/api-reference/metrics/get-web-container-metrics/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/metrics/get-web-container-metrics/</guid><description>&lt;h2 id="get-meterswebcontainerhostname"&gt;GET /meters/web/container/{hostName}&lt;/h2&gt;
 &lt;p&gt;웹 컨테이너의 메트릭을 호스트명 기준으로 조회합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;

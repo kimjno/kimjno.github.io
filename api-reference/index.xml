@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>API Reference on LENA Docs</title><link>https://gongpyung.github.io/api-reference/</link><description>Recent content in API Reference on LENA Docs</description><generator>Hugo</generator><language>ko</language><atom:link href="https://gongpyung.github.io/api-reference/index.xml" rel="self" type="application/rss+xml"/><item><title>시작하기</title><link>https://gongpyung.github.io/api-reference/getting-started/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/getting-started/</guid><description>&lt;h2 id="시작하기"&gt;시작하기&lt;/h2&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>API Reference on LENA Docs</title><link>https://kimjno.github.io/api-reference/</link><description>Recent content in API Reference on LENA Docs</description><generator>Hugo</generator><language>ko</language><atom:link href="https://kimjno.github.io/api-reference/index.xml" rel="self" type="application/rss+xml"/><item><title>시작하기</title><link>https://kimjno.github.io/api-reference/getting-started/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/getting-started/</guid><description>&lt;h2 id="시작하기"&gt;시작하기&lt;/h2&gt;
 &lt;p&gt;LENA REST API를 사용하면 LENA Manager의 모든 기능을 프로그래밍 방식으로 제어할 수 있습니다. 이 가이드에서는 첫 번째 API 호출을 수행하는 방법을 안내합니다.&lt;/p&gt;
 &lt;h3 id="사전-요구사항"&gt;사전 요구사항&lt;/h3&gt;
 &lt;ul&gt;
@@ -24,7 +24,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; &lt;span class="p"&gt;]&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="인증-확인"&gt;인증 확인&lt;/h3&gt;
-&lt;p&gt;API Key가 유효하지 않으면 &lt;code&gt;401 Unauthorized&lt;/code&gt; 응답이 반환됩니다:&lt;/p&gt;</description></item><item><title>인증</title><link>https://gongpyung.github.io/api-reference/authentication/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/authentication/</guid><description>&lt;h2 id="인증-방식"&gt;인증 방식&lt;/h2&gt;
+&lt;p&gt;API Key가 유효하지 않으면 &lt;code&gt;401 Unauthorized&lt;/code&gt; 응답이 반환됩니다:&lt;/p&gt;</description></item><item><title>인증</title><link>https://kimjno.github.io/api-reference/authentication/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/authentication/</guid><description>&lt;h2 id="인증-방식"&gt;인증 방식&lt;/h2&gt;
 &lt;p&gt;LENA REST API는 &lt;strong&gt;API Key&lt;/strong&gt; 기반 인증을 사용합니다. 모든 API 요청에 유효한 API Key를 포함해야 합니다.&lt;/p&gt;
 &lt;h3 id="api-key-전달-방법"&gt;API Key 전달 방법&lt;/h3&gt;
 &lt;p&gt;API Key는 쿼리 파라미터 &lt;code&gt;key&lt;/code&gt;로 전달합니다:&lt;/p&gt;
@@ -42,7 +42,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; &lt;span class="nt"&gt;&amp;#34;code&amp;#34;&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt; &lt;span class="s2"&gt;&amp;#34;UNAUTHORIZED&amp;#34;&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="권한-부족-응답"&gt;권한 부족 응답&lt;/h3&gt;
-&lt;p&gt;유효한 API Key이지만 해당 리소스에 대한 접근 권한이 없는 경우 &lt;code&gt;403 Forbidden&lt;/code&gt; 응답이 반환됩니다:&lt;/p&gt;</description></item><item><title>에러 처리</title><link>https://gongpyung.github.io/api-reference/errors/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/errors/</guid><description>&lt;h2 id="에러-응답-형식"&gt;에러 응답 형식&lt;/h2&gt;
+&lt;p&gt;유효한 API Key이지만 해당 리소스에 대한 접근 권한이 없는 경우 &lt;code&gt;403 Forbidden&lt;/code&gt; 응답이 반환됩니다:&lt;/p&gt;</description></item><item><title>에러 처리</title><link>https://kimjno.github.io/api-reference/errors/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/errors/</guid><description>&lt;h2 id="에러-응답-형식"&gt;에러 응답 형식&lt;/h2&gt;
 &lt;p&gt;API 요청이 실패하면 다음과 같은 JSON 형식의 에러 응답이 반환됩니다:&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-json" data-lang="json"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;{&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; &lt;span class="nt"&gt;&amp;#34;error&amp;#34;&lt;/span&gt;&lt;span class="p"&gt;:&lt;/span&gt; &lt;span class="s2"&gt;&amp;#34;에러에 대한 설명 메시지&amp;#34;&lt;/span&gt;&lt;span class="p"&gt;,&lt;/span&gt;

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>노드 관리 on LENA Docs</title><link>https://gongpyung.github.io/api-reference/node/</link><description>Recent content in 노드 관리 on LENA Docs</description><generator>Hugo</generator><language>ko</language><atom:link href="https://gongpyung.github.io/api-reference/node/index.xml" rel="self" type="application/rss+xml"/><item><title>모든 노드 조회</title><link>https://gongpyung.github.io/api-reference/node/list-nodes/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/node/list-nodes/</guid><description>&lt;h2 id="get-restnodes"&gt;GET /rest/nodes&lt;/h2&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>노드 관리 on LENA Docs</title><link>https://kimjno.github.io/api-reference/node/</link><description>Recent content in 노드 관리 on LENA Docs</description><generator>Hugo</generator><language>ko</language><atom:link href="https://kimjno.github.io/api-reference/node/index.xml" rel="self" type="application/rss+xml"/><item><title>모든 노드 조회</title><link>https://kimjno.github.io/api-reference/node/list-nodes/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/node/list-nodes/</guid><description>&lt;h2 id="get-restnodes"&gt;GET /rest/nodes&lt;/h2&gt;
 &lt;p&gt;등록된 모든 노드 목록을 조회합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -40,7 +40,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/nodes?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>노드 상세 조회</title><link>https://gongpyung.github.io/api-reference/node/get-node/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/node/get-node/</guid><description>&lt;h2 id="get-restnodesnodenamesystemssystemname"&gt;GET /rest/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>노드 상세 조회</title><link>https://kimjno.github.io/api-reference/node/get-node/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/node/get-node/</guid><description>&lt;h2 id="get-restnodesnodenamesystemssystemname"&gt;GET /rest/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
 &lt;p&gt;특정 노드의 상세 정보를 조회합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -93,7 +93,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/nodes/{nodeName}/systems/{systemName}?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>노드 등록 (Scale-out)</title><link>https://gongpyung.github.io/api-reference/node/create-node/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/node/create-node/</guid><description>&lt;h2 id="post-restnodes"&gt;POST /rest/nodes&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>노드 등록 (Scale-out)</title><link>https://kimjno.github.io/api-reference/node/create-node/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/node/create-node/</guid><description>&lt;h2 id="post-restnodes"&gt;POST /rest/nodes&lt;/h2&gt;
 &lt;p&gt;새로운 노드를 등록합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -164,7 +164,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -X POST &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/nodes?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>노드 수정</title><link>https://gongpyung.github.io/api-reference/node/modify-node/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/node/modify-node/</guid><description>&lt;h2 id="put-restnodesnodeidsystemssystemname"&gt;PUT /rest/nodes/{nodeId}/systems/{systemName}&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>노드 수정</title><link>https://kimjno.github.io/api-reference/node/modify-node/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/node/modify-node/</guid><description>&lt;h2 id="put-restnodesnodeidsystemssystemname"&gt;PUT /rest/nodes/{nodeId}/systems/{systemName}&lt;/h2&gt;
 &lt;p&gt;노드 정보를 수정합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -210,7 +210,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -X PUT &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/nodes/{nodeId}/systems/{systemName}?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>노드 삭제 (Scale-in)</title><link>https://gongpyung.github.io/api-reference/node/delete-node/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/node/delete-node/</guid><description>&lt;h2 id="delete-restnodesnodeidsystemssystemname"&gt;DELETE /rest/nodes/{nodeId}/systems/{systemName}&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>노드 삭제 (Scale-in)</title><link>https://kimjno.github.io/api-reference/node/delete-node/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/node/delete-node/</guid><description>&lt;h2 id="delete-restnodesnodeidsystemssystemname"&gt;DELETE /rest/nodes/{nodeId}/systems/{systemName}&lt;/h2&gt;
 &lt;p&gt;노드를 삭제합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -256,7 +256,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -X DELETE &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/nodes/{nodeId}/systems/{systemName}?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>[Public] 노드 목록 조회</title><link>https://gongpyung.github.io/api-reference/node/list-nodes-public/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/node/list-nodes-public/</guid><description>&lt;h2 id="get-restpublicnodes"&gt;GET /rest/public/nodes&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>[Public] 노드 목록 조회</title><link>https://kimjno.github.io/api-reference/node/list-nodes-public/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/node/list-nodes-public/</guid><description>&lt;h2 id="get-restpublicnodes"&gt;GET /rest/public/nodes&lt;/h2&gt;
 &lt;p&gt;인증 없이 노드 목록을 조회합니다. 테스트 목적으로 더미 데이터를 반환하며, 실제 운영 환경에서는 사용하지 마세요.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;p&gt;이 엔드포인트는 추가 파라미터가 필요하지 않습니다.&lt;/p&gt;

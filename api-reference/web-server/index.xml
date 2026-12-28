@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>웹 서버 관리 on LENA Docs</title><link>https://gongpyung.github.io/api-reference/web-server/</link><description>Recent content in 웹 서버 관리 on LENA Docs</description><generator>Hugo</generator><language>ko</language><atom:link href="https://gongpyung.github.io/api-reference/web-server/index.xml" rel="self" type="application/rss+xml"/><item><title>모든 웹 서버 조회</title><link>https://gongpyung.github.io/api-reference/web-server/list-web-servers/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/web-server/list-web-servers/</guid><description>&lt;h2 id="get-restwebservers"&gt;GET /rest/web/servers&lt;/h2&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>웹 서버 관리 on LENA Docs</title><link>https://kimjno.github.io/api-reference/web-server/</link><description>Recent content in 웹 서버 관리 on LENA Docs</description><generator>Hugo</generator><language>ko</language><atom:link href="https://kimjno.github.io/api-reference/web-server/index.xml" rel="self" type="application/rss+xml"/><item><title>모든 웹 서버 조회</title><link>https://kimjno.github.io/api-reference/web-server/list-web-servers/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/web-server/list-web-servers/</guid><description>&lt;h2 id="get-restwebservers"&gt;GET /rest/web/servers&lt;/h2&gt;
 &lt;p&gt;등록된 모든 웹 서버 목록을 조회합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -40,7 +40,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/web/servers?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>웹 서버 상세 조회</title><link>https://gongpyung.github.io/api-reference/web-server/get-web-server/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/web-server/get-web-server/</guid><description>&lt;h2 id="get-restwebserversserveridnodesnodenamesystemssystemname"&gt;GET /rest/web/servers/{serverId}/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>웹 서버 상세 조회</title><link>https://kimjno.github.io/api-reference/web-server/get-web-server/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/web-server/get-web-server/</guid><description>&lt;h2 id="get-restwebserversserveridnodesnodenamesystemssystemname"&gt;GET /rest/web/servers/{serverId}/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
 &lt;p&gt;특정 웹 서버의 상세 정보를 조회합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -98,7 +98,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/web/servers/{serverId}/nodes/{nodeName}/systems/{systemName}?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>웹 서버 설치/등록</title><link>https://gongpyung.github.io/api-reference/web-server/create-web-server/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/web-server/create-web-server/</guid><description>&lt;h2 id="post-restwebservers"&gt;POST /rest/web/servers&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>웹 서버 설치/등록</title><link>https://kimjno.github.io/api-reference/web-server/create-web-server/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/web-server/create-web-server/</guid><description>&lt;h2 id="post-restwebservers"&gt;POST /rest/web/servers&lt;/h2&gt;
 &lt;p&gt;웹 서버를 설치하거나 기존 서버를 등록합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -181,7 +181,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -X POST &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/web/servers?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>웹 서버 수정</title><link>https://gongpyung.github.io/api-reference/web-server/modify-web-server/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/web-server/modify-web-server/</guid><description>&lt;h2 id="put-restwebserversserveridnodesnodenamesystemssystemname"&gt;PUT /rest/web/servers/{serverId}/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>웹 서버 수정</title><link>https://kimjno.github.io/api-reference/web-server/modify-web-server/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/web-server/modify-web-server/</guid><description>&lt;h2 id="put-restwebserversserveridnodesnodenamesystemssystemname"&gt;PUT /rest/web/servers/{serverId}/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
 &lt;p&gt;웹 서버 설정을 수정합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -233,7 +233,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -X PUT &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/web/servers/{serverId}/nodes/{nodeName}/systems/{systemName}?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>웹 서버 삭제/해제</title><link>https://gongpyung.github.io/api-reference/web-server/delete-web-server/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/web-server/delete-web-server/</guid><description>&lt;h2 id="delete-restwebserversserveridnodesnodenamesystemssystemname"&gt;DELETE /rest/web/servers/{serverId}/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>웹 서버 삭제/해제</title><link>https://kimjno.github.io/api-reference/web-server/delete-web-server/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/web-server/delete-web-server/</guid><description>&lt;h2 id="delete-restwebserversserveridnodesnodenamesystemssystemname"&gt;DELETE /rest/web/servers/{serverId}/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
 &lt;p&gt;웹 서버를 삭제(uninstall)하거나 등록 해제(deregister)합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -291,7 +291,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -X DELETE &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/web/servers/{serverId}/nodes/{nodeName}/systems/{systemName}?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>웹 서버 제어 (시작/중지)</title><link>https://gongpyung.github.io/api-reference/web-server/control-web-server/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/web-server/control-web-server/</guid><description>&lt;h2 id="post-restwebserversserveridnodesnodenamesystemssystemnameaction"&gt;POST /rest/web/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/action&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>웹 서버 제어 (시작/중지)</title><link>https://kimjno.github.io/api-reference/web-server/control-web-server/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/web-server/control-web-server/</guid><description>&lt;h2 id="post-restwebserversserveridnodesnodenamesystemssystemnameaction"&gt;POST /rest/web/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/action&lt;/h2&gt;
 &lt;p&gt;웹 서버를 시작하거나 중지합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -362,7 +362,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -X POST &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/web/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/action?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>로드밸런서 워커 설정</title><link>https://gongpyung.github.io/api-reference/web-server/setup-workers/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/web-server/setup-workers/</guid><description>&lt;h2 id="put-restwebserversserveridnodesnodenamesystemssystemnameworker"&gt;PUT /rest/web/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/worker&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>로드밸런서 워커 설정</title><link>https://kimjno.github.io/api-reference/web-server/setup-workers/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/web-server/setup-workers/</guid><description>&lt;h2 id="put-restwebserversserveridnodesnodenamesystemssystemnameworker"&gt;PUT /rest/web/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/worker&lt;/h2&gt;
 &lt;p&gt;웹 서버의 로드밸런서 워커를 설정합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -414,7 +414,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -X PUT &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/web/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/worker?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>SSL 설정</title><link>https://gongpyung.github.io/api-reference/web-server/setup-ssl/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/web-server/setup-ssl/</guid><description>&lt;h2 id="post-restwebserversserveridnodesnodenamesystemssystemnamessl"&gt;POST /rest/web/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/ssl&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>SSL 설정</title><link>https://kimjno.github.io/api-reference/web-server/setup-ssl/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/web-server/setup-ssl/</guid><description>&lt;h2 id="post-restwebserversserveridnodesnodenamesystemssystemnamessl"&gt;POST /rest/web/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/ssl&lt;/h2&gt;
 &lt;p&gt;웹 서버에 SSL을 설정합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -466,7 +466,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -X POST &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/web/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/ssl?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>컨테이너 웹 서버 목록 조회</title><link>https://gongpyung.github.io/api-reference/web-server/list-web-container-servers/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/web-server/list-web-container-servers/</guid><description>&lt;h2 id="get-restwebcontainerservers"&gt;GET /rest/web/container/servers&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>컨테이너 웹 서버 목록 조회</title><link>https://kimjno.github.io/api-reference/web-server/list-web-container-servers/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/web-server/list-web-container-servers/</guid><description>&lt;h2 id="get-restwebcontainerservers"&gt;GET /rest/web/container/servers&lt;/h2&gt;
 &lt;p&gt;컨테이너 그룹에 속한 웹 서버 목록을 조회합니다. 컨테이너 IP, HTTP 포트 정보를 포함합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -539,7 +539,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/web/container/servers?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>등록 가능 웹 서버 목록 조회</title><link>https://gongpyung.github.io/api-reference/web-server/list-web-registerable/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/web-server/list-web-registerable/</guid><description>&lt;h2 id="get-restwebserversregisternodesnodenamesystemssystemname"&gt;GET /rest/web/servers/register/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>등록 가능 웹 서버 목록 조회</title><link>https://kimjno.github.io/api-reference/web-server/list-web-registerable/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/web-server/list-web-registerable/</guid><description>&lt;h2 id="get-restwebserversregisternodesnodenamesystemssystemname"&gt;GET /rest/web/servers/register/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
 &lt;p&gt;지정된 시스템의 노드에서 등록 가능한 웹 서버 목록을 조회합니다. 아직 LENA에 등록되지 않은 서버들을 반환합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -636,7 +636,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/web/servers/register/nodes/{nodeName}/systems/{systemName}?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>URI/Rewrite 설정 수정</title><link>https://gongpyung.github.io/api-reference/web-server/modify-uris/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/web-server/modify-uris/</guid><description>&lt;h2 id="put-restwebserversserveridnodesnodenamesystemssystemnameuri"&gt;PUT /rest/web/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/uri&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>URI/Rewrite 설정 수정</title><link>https://kimjno.github.io/api-reference/web-server/modify-uris/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/web-server/modify-uris/</guid><description>&lt;h2 id="put-restwebserversserveridnodesnodenamesystemssystemnameuri"&gt;PUT /rest/web/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/uri&lt;/h2&gt;
 &lt;p&gt;웹 서버의 URI 패턴 및 Rewrite 설정을 추가하거나 삭제합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;

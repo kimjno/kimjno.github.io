@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>WAS 서버 관리 on LENA Docs</title><link>https://gongpyung.github.io/api-reference/was-server/</link><description>Recent content in WAS 서버 관리 on LENA Docs</description><generator>Hugo</generator><language>ko</language><atom:link href="https://gongpyung.github.io/api-reference/was-server/index.xml" rel="self" type="application/rss+xml"/><item><title>모든 WAS 서버 조회</title><link>https://gongpyung.github.io/api-reference/was-server/list-was-servers/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/was-server/list-was-servers/</guid><description>&lt;h2 id="get-restwasservers"&gt;GET /rest/was/servers&lt;/h2&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>WAS 서버 관리 on LENA Docs</title><link>https://kimjno.github.io/api-reference/was-server/</link><description>Recent content in WAS 서버 관리 on LENA Docs</description><generator>Hugo</generator><language>ko</language><atom:link href="https://kimjno.github.io/api-reference/was-server/index.xml" rel="self" type="application/rss+xml"/><item><title>모든 WAS 서버 조회</title><link>https://kimjno.github.io/api-reference/was-server/list-was-servers/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/was-server/list-was-servers/</guid><description>&lt;h2 id="get-restwasservers"&gt;GET /rest/was/servers&lt;/h2&gt;
 &lt;p&gt;등록된 모든 WAS 서버 목록을 조회합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -41,7 +41,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/was/servers?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>WAS 서버 상세 조회</title><link>https://gongpyung.github.io/api-reference/was-server/get-was-server/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/was-server/get-was-server/</guid><description>&lt;h2 id="get-restwasserversserveridnodesnodenamesystemssystemname"&gt;GET /rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>WAS 서버 상세 조회</title><link>https://kimjno.github.io/api-reference/was-server/get-was-server/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/was-server/get-was-server/</guid><description>&lt;h2 id="get-restwasserversserveridnodesnodenamesystemssystemname"&gt;GET /rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
 &lt;p&gt;특정 WAS 서버의 상세 정보를 조회합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -101,7 +101,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>WAS 서버 설치/등록</title><link>https://gongpyung.github.io/api-reference/was-server/create-was-server/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/was-server/create-was-server/</guid><description>&lt;h2 id="post-restwasservers"&gt;POST /rest/was/servers&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>WAS 서버 설치/등록</title><link>https://kimjno.github.io/api-reference/was-server/create-was-server/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/was-server/create-was-server/</guid><description>&lt;h2 id="post-restwasservers"&gt;POST /rest/was/servers&lt;/h2&gt;
 &lt;p&gt;WAS 서버를 설치하거나 기존 서버를 등록합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -196,7 +196,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -X POST &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/was/servers?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>WAS 서버 수정</title><link>https://gongpyung.github.io/api-reference/was-server/modify-was-server/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/was-server/modify-was-server/</guid><description>&lt;h2 id="put-restwasserversserveridnodesnodenamesystemssystemname"&gt;PUT /rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>WAS 서버 수정</title><link>https://kimjno.github.io/api-reference/was-server/modify-was-server/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/was-server/modify-was-server/</guid><description>&lt;h2 id="put-restwasserversserveridnodesnodenamesystemssystemname"&gt;PUT /rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
 &lt;p&gt;WAS 서버 설정을 수정합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -248,7 +248,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -X PUT &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>WAS 서버 삭제/해제</title><link>https://gongpyung.github.io/api-reference/was-server/delete-was-server/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/was-server/delete-was-server/</guid><description>&lt;h2 id="delete-restwasserversserveridnodesnodenamesystemssystemname"&gt;DELETE /rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>WAS 서버 삭제/해제</title><link>https://kimjno.github.io/api-reference/was-server/delete-was-server/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/was-server/delete-was-server/</guid><description>&lt;h2 id="delete-restwasserversserveridnodesnodenamesystemssystemname"&gt;DELETE /rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
 &lt;p&gt;WAS 서버를 삭제(uninstall)하거나 등록 해제(deregister)합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -306,7 +306,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -X DELETE &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>WAS 서버 제어 (시작/중지)</title><link>https://gongpyung.github.io/api-reference/was-server/control-was-server/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/was-server/control-was-server/</guid><description>&lt;h2 id="post-restwasserversserveridnodesnodenamesystemssystemnameaction"&gt;POST /rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/action&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>WAS 서버 제어 (시작/중지)</title><link>https://kimjno.github.io/api-reference/was-server/control-was-server/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/was-server/control-was-server/</guid><description>&lt;h2 id="post-restwasserversserveridnodesnodenamesystemssystemnameaction"&gt;POST /rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/action&lt;/h2&gt;
 &lt;p&gt;WAS 서버를 시작하거나 중지합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -383,7 +383,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -X POST &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/action?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>세션 클러스터링 설정</title><link>https://gongpyung.github.io/api-reference/was-server/setup-session-clustering/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/was-server/setup-session-clustering/</guid><description>&lt;h2 id="post-restwasserversserveridnodesnodenamesystemssystemnamesession"&gt;POST /rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/session&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>세션 클러스터링 설정</title><link>https://kimjno.github.io/api-reference/was-server/setup-session-clustering/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/was-server/setup-session-clustering/</guid><description>&lt;h2 id="post-restwasserversserveridnodesnodenamesystemssystemnamesession"&gt;POST /rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/session&lt;/h2&gt;
 &lt;p&gt;WAS 서버에 세션 클러스터링을 설정합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -435,7 +435,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -X POST &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/session?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>세션 클러스터링 해제</title><link>https://gongpyung.github.io/api-reference/was-server/remove-session-clustering/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/was-server/remove-session-clustering/</guid><description>&lt;h2 id="delete-restwasserversserveridnodesnodenamesystemssystemnamesession"&gt;DELETE /rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/session&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>세션 클러스터링 해제</title><link>https://kimjno.github.io/api-reference/was-server/remove-session-clustering/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/was-server/remove-session-clustering/</guid><description>&lt;h2 id="delete-restwasserversserveridnodesnodenamesystemssystemnamesession"&gt;DELETE /rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/session&lt;/h2&gt;
 &lt;p&gt;WAS 서버의 세션 클러스터링을 해제합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -487,7 +487,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -X DELETE &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/session?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>데이터소스 연결</title><link>https://gongpyung.github.io/api-reference/was-server/attach-datasource/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/was-server/attach-datasource/</guid><description>&lt;h2 id="post-restwasserversserveridnodesnodenamesystemssystemnamedatasource"&gt;POST /rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/datasource&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>데이터소스 연결</title><link>https://kimjno.github.io/api-reference/was-server/attach-datasource/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/was-server/attach-datasource/</guid><description>&lt;h2 id="post-restwasserversserveridnodesnodenamesystemssystemnamedatasource"&gt;POST /rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/datasource&lt;/h2&gt;
 &lt;p&gt;WAS 서버에 데이터소스를 연결합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -558,7 +558,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -X POST &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/datasource?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>데이터소스 해제</title><link>https://gongpyung.github.io/api-reference/was-server/detach-datasource/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/was-server/detach-datasource/</guid><description>&lt;h2 id="delete-restwasserversserveridnodesnodenamesystemssystemnamedatasource"&gt;DELETE /rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/datasource&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>데이터소스 해제</title><link>https://kimjno.github.io/api-reference/was-server/detach-datasource/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/was-server/detach-datasource/</guid><description>&lt;h2 id="delete-restwasserversserveridnodesnodenamesystemssystemnamedatasource"&gt;DELETE /rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/datasource&lt;/h2&gt;
 &lt;p&gt;WAS 서버에서 데이터소스를 해제합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -616,7 +616,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -X DELETE &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/datasource?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>애플리케이션 배포</title><link>https://gongpyung.github.io/api-reference/was-server/deploy-application/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/was-server/deploy-application/</guid><description>&lt;h2 id="post-restwasserversserveridnodesnodenamesystemssystemnameapplication"&gt;POST /rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/application&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>애플리케이션 배포</title><link>https://kimjno.github.io/api-reference/was-server/deploy-application/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/was-server/deploy-application/</guid><description>&lt;h2 id="post-restwasserversserveridnodesnodenamesystemssystemnameapplication"&gt;POST /rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/application&lt;/h2&gt;
 &lt;p&gt;WAS 서버에 애플리케이션을 배포합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -668,7 +668,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -X POST &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/application?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>애플리케이션 배포 해제</title><link>https://gongpyung.github.io/api-reference/was-server/undeploy-application/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/was-server/undeploy-application/</guid><description>&lt;h2 id="delete-restwasserversserveridnodesnodenamesystemssystemnameapplication"&gt;DELETE /rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/application&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>애플리케이션 배포 해제</title><link>https://kimjno.github.io/api-reference/was-server/undeploy-application/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/was-server/undeploy-application/</guid><description>&lt;h2 id="delete-restwasserversserveridnodesnodenamesystemssystemnameapplication"&gt;DELETE /rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/application&lt;/h2&gt;
 &lt;p&gt;WAS 서버에서 애플리케이션을 배포 해제합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -720,7 +720,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -X DELETE &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/application?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>애플리케이션 상태 조회</title><link>https://gongpyung.github.io/api-reference/was-server/get-application-status/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/was-server/get-application-status/</guid><description>&lt;h2 id="get-restwasserversserveridnodesnodenamesystemssystemnameapplicationsstatus"&gt;GET /rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/applications/status&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>애플리케이션 상태 조회</title><link>https://kimjno.github.io/api-reference/was-server/get-application-status/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/was-server/get-application-status/</guid><description>&lt;h2 id="get-restwasserversserveridnodesnodenamesystemssystemnameapplicationsstatus"&gt;GET /rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/applications/status&lt;/h2&gt;
 &lt;p&gt;WAS 서버에 배포된 애플리케이션의 상태를 조회합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -778,7 +778,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/applications/status?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>컨테이너 WAS 서버 목록 조회</title><link>https://gongpyung.github.io/api-reference/was-server/list-was-container-servers/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/was-server/list-was-container-servers/</guid><description>&lt;h2 id="get-restwascontainerservers"&gt;GET /rest/was/container/servers&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>컨테이너 WAS 서버 목록 조회</title><link>https://kimjno.github.io/api-reference/was-server/list-was-container-servers/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/was-server/list-was-container-servers/</guid><description>&lt;h2 id="get-restwascontainerservers"&gt;GET /rest/was/container/servers&lt;/h2&gt;
 &lt;p&gt;컨테이너 그룹에 속한 WAS 서버 목록을 조회합니다. 컨테이너 IP, HTTP 포트 정보를 포함합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -851,7 +851,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/was/container/servers?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>등록 가능 WAS 서버 목록 조회</title><link>https://gongpyung.github.io/api-reference/was-server/list-was-registerable/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/was-server/list-was-registerable/</guid><description>&lt;h2 id="get-restwasserversregisternodesnodenamesystemssystemname"&gt;GET /rest/was/servers/register/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>등록 가능 WAS 서버 목록 조회</title><link>https://kimjno.github.io/api-reference/was-server/list-was-registerable/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/was-server/list-was-registerable/</guid><description>&lt;h2 id="get-restwasserversregisternodesnodenamesystemssystemname"&gt;GET /rest/was/servers/register/nodes/{nodeName}/systems/{systemName}&lt;/h2&gt;
 &lt;p&gt;지정된 시스템의 노드에서 등록 가능한 WAS 서버 목록을 조회합니다. 아직 LENA에 등록되지 않은 서버들을 반환합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
@@ -954,7 +954,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="p"&gt;}&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id="example"&gt;Example&lt;/h3&gt;
 &lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl &lt;span class="s2"&gt;&amp;#34;https://{{manager-host}}:{{port}}/rest/was/servers/register/nodes/{nodeName}/systems/{systemName}?key=YOUR_API_KEY&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>WAS 리소스 가져오기</title><link>https://gongpyung.github.io/api-reference/was-server/import-resource/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://gongpyung.github.io/api-reference/was-server/import-resource/</guid><description>&lt;h2 id="post-restwasserversserveridnodesnodenamesystemssystemnameresource"&gt;POST /rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/resource&lt;/h2&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>WAS 리소스 가져오기</title><link>https://kimjno.github.io/api-reference/was-server/import-resource/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://kimjno.github.io/api-reference/was-server/import-resource/</guid><description>&lt;h2 id="post-restwasserversserveridnodesnodenamesystemssystemnameresource"&gt;POST /rest/was/servers/{serverId}/nodes/{nodeName}/systems/{systemName}/resource&lt;/h2&gt;
 &lt;p&gt;LENA에 등록된 리소스를 WAS 서버로 가져옵니다. 데이터소스, 애플리케이션, JMS, JTA 리소스를 지원합니다.&lt;/p&gt;
 &lt;h3 id="request"&gt;Request&lt;/h3&gt;
 &lt;h4 id="query-parameters"&gt;Query Parameters&lt;/h4&gt;
